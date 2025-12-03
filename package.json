@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.16.3"
+  },
+  "name": "03-proyecto-postgres",
+  "version": "1.0.0",
+  "description": "Operación,Ruta,Comando curl\r Leer Todos,/leer,curl http://localhost:3000/leer\r Crear,/crear,\"curl -X POST http://localhost:3000/crear -H \"\"Content-Type: application/json\"\" -d '{\"\"titulo\"\": \"\"1984\"\", \"\"autor\"\": \"\"George Orwell\"\", \"\"anio_publicacion\"\": 1949, \"\"isbn\"\": \"\"978-0451524935\"\"}'\"\r Editar,/editar/1,\"curl -X PUT http://localhost:3000/editar/1 -H \"\"Content-Type: application/json\"\" -d '{\"\"anio_publicacion\"\": 2025}'\"\r Borrar,/borrar/2,curl -X DELETE http://localhost:3000/borrar/2",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

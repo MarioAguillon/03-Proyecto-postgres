@@ -1,0 +1,6 @@
+Operación CRUD,Método HTTP,Ruta (URL),Función en PostgreSQL,Propósito
+READ (Leer Todos),GET,/leer,SELECT * FROM libros,Obtiene la lista completa de todos los libros.
+READ (Leer Uno),GET,/leer/:id,SELECT * FROM libros WHERE id = $1,Obtiene los detalles de un libro específico por su ID.
+CREATE (Crear),POST,/crear,INSERT INTO libros (...) VALUES (...),Crea un nuevo libro enviando datos JSON.
+UPDATE (Editar),PUT,/editar/:id,UPDATE libros SET ... WHERE id = $1,Modifica los datos de un libro existente usando su ID.
+DELETE (Borrar),DELETE,/borrar/:id,DELETE FROM libros WHERE id = $1,Elimina un libro específico usando su ID.
